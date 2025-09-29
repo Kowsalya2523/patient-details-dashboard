@@ -1,0 +1,180 @@
+.patient-vitals {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: max-content;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: #222;
+}
+
+.patient-id {
+    font-size: 13px;
+    color: #555;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #007bff;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.patient-id span {
+    color: #888;
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn.blue {
+    background: #007bff;
+    color: #fff;
+    width: 50%;
+    text-align: center;
+}
+
+.ai-summary {
+    background: #f9fbff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.ai-summary-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: #1d4ed8;
+}
+
+
+.vital-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.vital-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fafafa;
+    padding: 12px;
+}
+
+.vital-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #e6f0ff;
+    border: 2px solid #007bff;
+    color: #007bff;
+    flex-shrink: 0;
+}
+
+.vital-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.vital-value {
+    font-weight: bold;
+    font-size: 15px;
+    margin: 0;
+}
+
+.vital-label {
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+}
+
+.allergies h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    border-top: 1px solid #ccc;
+    padding-top: 12px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background: #e6f0ff;
+    border: 2px solid #007bff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 16px;
+}
+
+.pv-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 220px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #0b5ed7;
+    box-shadow: 0 0 3px rgba(11, 94, 215, 0.3);
+}
+
+.vitals-heading{
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ccc;
+    padding-top: 12px;
+}

@@ -1,0 +1,62 @@
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e6f7ff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #e6e6e6;
+    height: 60px;
+    box-sizing: border-box;
+}
+
+.search-box input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 220px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #0b5ed7;
+    box-shadow: 0 0 3px rgba(11, 94, 215, 0.3);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.calendar-input {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.calendar-input:focus {
+    border-color: #0b5ed7;
+    box-shadow: 0 0 3px rgba(11, 94, 215, 0.3);
+}
+
+.icon {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.icon:hover {
+    color: #0b5ed7;
+}
+
+.profile {
+    background: #f0f4ff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #0b5ed7;
+    font-weight: 600;
+    cursor: pointer;
+}

@@ -1,0 +1,19 @@
+.reason-trend {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(15,23,42,0.06);
+  margin-bottom: 20px;
+}
+
+.reason-trend h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.chart-wrapper {
+  height: 30vh;
+  width: 100%;
+}

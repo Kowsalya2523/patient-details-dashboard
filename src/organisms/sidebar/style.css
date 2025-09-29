@@ -1,0 +1,136 @@
+:root {
+    --sidebar-bg: #e6f7ff;
+    --item-hover: #d6efff;
+    --selected-bg: #0b5ed7;
+    --selected-color: #ffffff;
+    --text-color: #0f1724;
+    --radius: 10px;
+    --gap: 8px;
+    --border-color: #c2dff7;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: var(--sidebar-bg);
+    padding: 16px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-text {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+}
+
+.menu-item {
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    color: var(--text-color);
+    font-size: 15px;
+    transition: background-color 150ms ease, color 150ms ease, transform 100ms ease;
+    user-select: none;
+}
+
+.menu-item:hover,
+.menu-item:focus {
+    background: var(--item-hover);
+    outline: none;
+    transform: translateY(-1px);
+}
+
+.menu-item.selected {
+    background: var(--selected-bg);
+    color: var(--selected-color);
+    box-shadow: 0 2px 6px rgba(11, 94, 215, 0.18);
+}
+
+.menu-item.with-border {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 16px;
+}
+
+.theme-pill {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+    border: 1px solid #c2dff7;
+    border-radius: 25px;
+    background: #f5f7fb;
+    margin-top: auto;
+}
+
+.pill-btn {
+    flex: 1;
+    padding: 6px 10px;
+    border: none;
+    background: transparent;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #0f1724;
+    transition: background 0.3s, color 0.3s;
+}
+
+.pill-btn.active {
+    background: #0b5ed7;
+    color: #ffffff;
+}
+
+.card {
+    background: linear-gradient(135deg, #37CFFF 0%, #5AC8FA 100%);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 200px;
+    position: relative;
+    margin-top: 24px;
+    color: #fff;
+}
+
+
+.badge {
+    background: #f1f5f9;
+    color: #333;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+}
+
+.description {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.button {
+    margin-top: auto;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
